@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Forfait de base</title>
+    <style>
+        :root {
+            --surface: #fff;
+            --text: #1a1a1a;
+            --price: #067a32;
+            --line: #eee;
+            --action: #00e;
+            --action-hover: #00008b;
+            --shadow: #ccc;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: system-ui, sans-serif;
+            color: var(--text);
+            background: #f5f5f5;
+        }
+
+        .pricing {
+            width: min(300px, 100%);
+            padding: 10px;
+            background: var(--surface);
+            box-shadow: 0 0 10px var(--shadow);
+        }
+
+        .pricing h2 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .price {
+            margin: 0.5rem 0 0;
+            font-size: 18px;
+            color: var(--price);
+        }
+
+        .price span {
+            font-size: 0.85em;
+        }
+
+        .pricing ul {
+            margin: 1rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .pricing li {
+            padding: 4px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .pricing li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            border: 0;
+            background: var(--action);
+            color: #fff;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .pricing button:hover {
+            background: var(--action-hover);
+        }
+
+        .pricing button:focus-visible {
+            outline: 2px solid var(--action-hover);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <article class="pricing">
+            <header>
+                <h2>Forfait de base</h2>
+                <p class="price"><data value="9.99">9,99 $</data><span>/mois</span></p>
+            </header>
+
+            <ul>
+                <li>1 Go de stockage</li>
+                <li>Assistance de base</li>
+                <li>Toutes les fonctionnalités principales</li>
+            </ul>
+
+            <button type="button">Démarrer l'essai</button>
+        </article>
+    </main>
+</body>
+
+</html>
